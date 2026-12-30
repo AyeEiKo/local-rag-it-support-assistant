@@ -1,0 +1,19 @@
+# Local vector database
+chroma_db/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+
+# Editor / operating system
+.DS_Store
+Thumbs.db
+.vscode/

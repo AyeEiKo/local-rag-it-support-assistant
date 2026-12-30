@@ -1,0 +1,16 @@
+SAMPLE IT SUPPORT KNOWLEDGE BASE
+(Fictional example for learning Retrieval-Augmented Generation / RAG)
+
+[KB-01] Password Reset
+If an employee forgets their password, they should select "Forgot Password" on the company login page. Enter the registered work email address and follow the reset link. If no email arrives within 10 minutes, contact the IT helpdesk.
+
+[KB-02] Failed Online Payment
+If an online payment fails, check the transaction status, transaction logs, and payment gateway API response. Before retrying the payment, confirm that the customer has not already been charged to avoid a duplicate payment.
+
+[KB-03] Office Wi-Fi Problem
+If an employee cannot connect to office Wi-Fi, verify the Wi-Fi network name, turn Wi-Fi off and on, and restart the device. If the problem persists, contact the IT helpdesk.
+
+[KB-04] Leave Approval Notification
+When an employee submits a leave request in the HR portal, the assigned manager receives an approval notification. If the manager does not receive it, check the manager assignment and email notification settings.
+
+NOTE: All details above are illustrative, not real company policies.
